@@ -1,0 +1,51 @@
+{
+  "geo_series": "GSE293163",
+  "bioproject": "PRJNA1243092",
+  "project_geo_samples": 30,
+  "project_sra_runs": 30,
+  "project_sra_experiments": 30,
+  "project_ena_runs": 30,
+  "target_samples": 8,
+  "target_biological_subjects": 4,
+  "target_runs": 8,
+  "run_counts_per_sample": {
+    "GSM8877704": 1,
+    "GSM8877705": 1,
+    "GSM8877706": 1,
+    "GSM8877707": 1,
+    "GSM8877708": 1,
+    "GSM8877709": 1,
+    "GSM8877710": 1,
+    "GSM8877711": 1
+  },
+  "total_spots": 244055938,
+  "total_bases": 73704893276,
+  "total_sra_reported_size_MB": 20716,
+  "total_sra_xml_run_bytes": 21727334820,
+  "total_ena_fastq_pair_bytes": 25385879504,
+  "total_original_fastq_pair_bytes": 34199311679,
+  "sequencing_batch_proxy_counts": {
+    "20240216_LH00227_0050_A22HJLNLT3_L002": 8
+  },
+  "library_prep_batch_known": 0,
+  "design_columns": [
+    "intercept",
+    "subject_09",
+    "subject_10",
+    "subject_11",
+    "condition_post"
+  ],
+  "base_design_rank": 5,
+  "base_design_residual_df": 3,
+  "post_pre_contrast": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "contrast_estimable_base_model": true,
+  "rank_with_constant_sequencing_proxy_indicator": 5,
+  "hypothetical_rank_if_prep_batch_equals_condition": 5,
+  "note": "No expression data used. Unknown preparation batch remains a limitation. Filename proxy is not a verified instrument log."
+}

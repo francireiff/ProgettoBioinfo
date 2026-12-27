@@ -6,5 +6,6 @@
 - Fase 1: in corso
 - Task 1.1: completato e approvato
 - Task 1.2: completato e approvato
-- Prossimo task: 1.3 - Manifest dei campioni
-- Stato: in attesa di autorizzazione all'avvio del task 1.3
+- Task 1.3: completato e approvato
+- Prossimo task: 1.4 - Fattibilità e protocollo
+- Stato: in attesa di autorizzazione all'avvio del task 1.4
