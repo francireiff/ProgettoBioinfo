@@ -1,0 +1,2 @@
+resource_id	type	release	url	acquisition_date	local_path	sha256	redistribution_status	notes
+micromamba_archive	software	2.10.0	https://micro.mamba.pm/api/micromamba/linux-64/latest	2026-12-27	/tmp/micromamba.tar.bz2	ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad	not_assessed	Bootstrap archive; locally computed checksum

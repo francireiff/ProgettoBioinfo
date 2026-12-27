@@ -1,0 +1,13 @@
+name: bioinfo-stats
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconductor-apeglm
+  - bioconductor-clusterprofiler
+  - bioconductor-deseq2
+  - bioconductor-org.hs.eg.db
+  - bioconductor-tximport
+  - r-base
+  - r-ggplot2
+  - r-pheatmap

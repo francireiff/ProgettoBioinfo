@@ -1,7 +1,10 @@
-﻿# Stato del progetto
+# Stato del progetto
 
 - Roadmap: v1.3
 - Fase 0: completata
-- Avanzamento operativo: 0/8
-- Prossimo task: 1.1 - Analisi del paper
-- Stato: in attesa di avvio
+- Avanzamento operativo: 0/8 fasi completate
+- Fase 1: in corso
+- Task 1.1: completato e approvato
+- Task 1.2: completato e approvato
+- Prossimo task: 1.3 - Manifest dei campioni
+- Stato: in attesa di autorizzazione all'avvio del task 1.3

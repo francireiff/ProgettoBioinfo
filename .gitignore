@@ -9,3 +9,15 @@ __pycache__/
 .Rhistory
 .RData
 .Rproj.user/
+
+# Local configuration and sensitive files
+.env.*
+.Renviron
+.netrc
+config/local.*
+config/secrets/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx

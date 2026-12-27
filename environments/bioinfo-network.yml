@@ -1,0 +1,13 @@
+name: bioinfo-network
+channels:
+  - conda-forge
+dependencies:
+  - matplotlib
+  - networkx
+  - numpy
+  - pandas
+  - pip
+  - pytest
+  - python=3.12
+  - pyyaml
+  - scipy
