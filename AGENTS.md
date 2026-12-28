@@ -71,6 +71,14 @@ La guida didattica non deve essere una semplice traduzione o un riassunto della 
 
 Non è necessario produrre guide autonome per attività puramente amministrative o tecniche di minima rilevanza.
 
+
+Per ogni subtask scientificamente significativa deve essere mantenuta una sola scheda scientifica in inglese e una sola guida didattica in italiano. Durante le iterazioni, aggiornare progressivamente gli stessi documenti, consegnandone la versione consolidata al termine della subtask. Non integrare nella repository bozze intermedie ridondanti.
+
+I rendiconti destinati al Project Manager costituiscono strumenti di coordinamento e non artefatti scientifici da inserire nella repository.
+
+La documentazione scientifica deve riportare le procedure effettive di riproduzione, l'ambiente, i comandi scientificamente rilevanti e i risultati delle verifiche. La guida didattica deve spiegare come replicare e comprendere tali procedure. Escludere da entrambe le operazioni puramente amministrative.
+
+
 ## 5. Convenzioni linguistiche
 
 Utilizza l'italiano per:

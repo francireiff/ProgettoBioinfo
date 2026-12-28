@@ -2,10 +2,22 @@
 
 - Roadmap: v1.3
 - Fase 0: completata
-- Avanzamento operativo: 0/8 fasi completate
-- Fase 1: in corso
+- Avanzamento operativo: 1/8 fasi completate
+- Fase 1: completata e approvata
 - Task 1.1: completato e approvato
 - Task 1.2: completato e approvato
 - Task 1.3: completato e approvato
-- Prossimo task: 1.4 - Fattibilità e protocollo
-- Stato: in attesa di autorizzazione all'avvio del task 1.4
+- Task 1.4: completato e approvato
+- Checkpoint 1: approvato; dipendenze future non bloccanti
+- Prossimo task: 2.1 - Acquisizione dei FASTQ
+- Stato: in attesa di autorizzazione all'avvio del task 2.1
+
+## Dipendenze aperte
+
+- Fase 6: licenza definitiva DisGeNET, completezza
+  degli export e verifica delle evidenze curate umane.
+- Fase 6: conferma della convenzione di network separation.
+- Fase 7: accesso autorizzato a DrugBank oppure approvazione
+  del docente per l'alternativa ChEMBL.
+- Fase 7: definizione della rappresentazione dei complessi
+  proteici, subordinata alle indicazioni del docente.

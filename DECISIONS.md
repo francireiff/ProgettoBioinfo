@@ -10,3 +10,15 @@
 | 2026-12-27 | 1.3.1–1.3.4 | Separare manifest campioni e run, collegamento GSM con SRR come chiave tecnica; validare sulle fonti primarie e conservare snapshot/checksum | Evitare duplicazione di repliche biologiche, rendere la riconciliazione riproducibile. |
 | 2026-12-27 | 1.3.3 | Dichiarare la direzionalità da protocollo; orientamento effettivo da verificare quando autorizzato | Nessun flag definitivo deciso dai soli nomi di kit. |
 | 2026-12-27 | 1.3.5 | Documentare proxy di sequenziamento unico, batch preparazione NA; base design appaiato identificabile, senza covariata batch arbitraria | Rango 5/5, df 3, contrasto stimabile condizionatamente all'assenza di confondimento non misurato; sospendere in caso di confondimento completo accertato. |
+| 2026-12-28 | 1.4 — D1 | ChEMBL 37 MoA come alternativa condizionata a DrugBank; DrugCentral complementare | Disponibilità verificata delle annotazioni, subordinatamente all'approvazione del docente. |
+| 2026-12-28 | 1.4 — D2 | Nessuna espansione automatica dei complessi proteici | L'appartenenza a un complesso non dimostra un'interazione diretta con il farmaco. |
+| 2026-12-28 | 1.4 — D3 | DisGeNET fonte primaria; Open Targets come alternativa condizionata | Preservare la conformità all'assignment e la coerenza delle evidenze biologiche. |
+| 2026-12-28 | 1.4 — G1 | Congelamento delle annotazioni GO e della collezione Biological Process | Riproducibilità e prevenzione della selezione a posteriori. |
+| 2026-12-28 | 1.4 — G2 | Ranking Wald decrescente con identificativo ENSG come criterio deterministico per le parità | Preservare la statistica originale e garantire un ordinamento riproducibile. |
+| 2026-12-28 | 1.4 — G3 | Configurazione GSEA mediante clusterProfiler e fgsea secondo il protocollo consolidato, con seed 42 e verifica BH | Controllo della riproducibilità e della correzione per test multipli. |
+| 2026-12-28 | 1.4 — Protocollo RNA-seq | Ensembl 116 GRCh38.p14, cDNA e ncRNA, indice Salmon con decoy genomici | Coerenza tra riferimento, annotazione e quantificazione. |
+| 2026-12-28 | 1.4 — Protocollo DEA | Modello DESeq2 appaiato e criteri primari di filtraggio, significatività e selezione definiti nella scheda scientifica | Preservare l'identificabilità del contrasto ed evitare scelte guidate dai risultati. |
+| 2026-12-28 | 1.4 — Protocollo STRING | STRING 12.5 physical, combined_score ≥ 700 e almeno un'evidenza sperimentale o da database non trasferita | Selezione riproducibile delle interazioni fisiche. |
+| 2026-12-28 | 1.4 — Network separation | Symmetric closest primaria provvisoria e all-pairs come sensibilità, subordinatamente al docente | Definire la convenzione prima di osservare le distanze. |
+| 2026-12-28 | 1.4 — Modello nullo | 1.000 repliche per farmaco, campionamento per grado esatto, seed 42 e diagnostica della variabilità | Controllare l'influenza della numerosità e della distribuzione dei gradi. |
+| 2026-12-28 | Checkpoint 1 | Approvazione senza riserve bloccanti del protocollo consolidato del task 1.4 | Fattibilità verificata; dipendenze relative a licenze, completezza degli export e autorizzazioni rinviate ai rispettivi rami. |
