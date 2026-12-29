@@ -12,8 +12,9 @@
 - Fase 2: in corso
 - Task 2.1: completato e approvato dal PM-A
 - Task 2.2: completato e approvato dal PM-A
-- Prossimo task: 2.3 - Trimming
-- Stato: preparazione del trimming autorizzata; esecuzione subordinata all'approvazione della configurazione
+- Task 2.3: completato e approvato dal PM-A
+- Prossimo task: 2.4 - Preparazione del riferimento e indice Salmon
+- Stato: avvio del task 2.4 autorizzato dal PM-A
 
 ## Dipendenze aperte
 

@@ -29,3 +29,8 @@
 | 2026-12-29 | 2.2 | FastQC 0.13.0 e MultiQC 1.35 con riconciliazione dei conteggi | Verifica di tutti i 16 FASTQ e delle quattro coppie biologiche. |
 | 2026-12-29 | 2.2.4 | Adapter trimming mirato e paired-end approvato in linea di principio | Adattatori rilevati nel 22,78–31,44% al punto cumulativo terminale. Parametri da approvare nel task 2.3. |
 | 2026-12-29 | 2.2.4 | Nessuna esclusione di campioni o deduplicazione generalizzata | Evidenze insufficienti per giustificare tali interventi. |
+
+| 2026-12-29 | 2.3 | Cutadapt 5.2 in ambiente bioinfo-trimming dedicato | Isolamento e riproducibilità delle dipendenze. |
+| 2026-12-29 | 2.3 | Adapter trimming paired-end, overlap 5, errore 0,1, senza indel, lunghezza minima 35 bp e pair-filter any | Rimozione mirata degli adattatori e conservazione della sincronizzazione. |
+| 2026-12-29 | 2.3 | Nessun trimming specifico poly-G, trimming generalizzato per qualità o deduplicazione | Evidenze insufficienti per ulteriori interventi. |
+| 2026-12-29 | 2.3 | Utilizzo dei FASTQ trimmati validati nelle analisi successive | Tutti i criteri di accettazione soddisfatti; quattro coppie biologiche preservate. |
