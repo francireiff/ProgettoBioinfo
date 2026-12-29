@@ -9,8 +9,10 @@
 - Task 1.3: completato e approvato
 - Task 1.4: completato e approvato
 - Checkpoint 1: approvato; dipendenze future non bloccanti
-- Prossimo task: 2.1 - Acquisizione dei FASTQ
-- Stato: in attesa di autorizzazione all'avvio del task 2.1
+- Fase 2: in corso
+- Task 2.1: completato e approvato dal PM-A
+- Prossimo task: 2.2 - Quality Control
+- Stato: avvio del task 2.2 autorizzato dal PM-A
 
 ## Dipendenze aperte
 

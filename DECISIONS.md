@@ -22,3 +22,6 @@
 | 2026-12-28 | 1.4 — Network separation | Symmetric closest primaria provvisoria e all-pairs come sensibilità, subordinatamente al docente | Definire la convenzione prima di osservare le distanze. |
 | 2026-12-28 | 1.4 — Modello nullo | 1.000 repliche per farmaco, campionamento per grado esatto, seed 42 e diagnostica della variabilità | Controllare l'influenza della numerosità e della distribuzione dei gradi. |
 | 2026-12-28 | Checkpoint 1 | Approvazione senza riserve bloccanti del protocollo consolidato del task 1.4 | Fattibilità verificata; dipendenze relative a licenze, completezza degli export e autorizzazioni rinviate ai rispettivi rami. |
+| 2026-12-29 | 2.1 | SRA Normalized, prefetch, vdb-validate e fasterq-dump split-3 | Conservazione delle qualità originali e verifica di integrità e completezza. |
+| 2026-12-29 | 2.1 | Compressione gzip lossless: livello 6 per la pilota, livello 1 e mate concorrenti per le altre run | Riduzione dei tempi senza alterazione dei dati decompressi. |
+| 2026-12-29 | 2.1 | Validazione integrale dei FASTQ e audit finale mediante SHA-256 e manifest | Verifica dei conteggi, dei mate, dell'identità dei file e dell'associazione biologica. |
