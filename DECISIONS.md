@@ -34,3 +34,8 @@
 | 2026-12-29 | 2.3 | Adapter trimming paired-end, overlap 5, errore 0,1, senza indel, lunghezza minima 35 bp e pair-filter any | Rimozione mirata degli adattatori e conservazione della sincronizzazione. |
 | 2026-12-29 | 2.3 | Nessun trimming specifico poly-G, trimming generalizzato per qualità o deduplicazione | Evidenze insufficienti per ulteriori interventi. |
 | 2026-12-29 | 2.3 | Utilizzo dei FASTQ trimmati validati nelle analisi successive | Tutti i criteri di accettazione soddisfatti; quattro coppie biologiche preservate. |
+
+| 2026-12-29 | 2.4 — Annotazione | GTF esteso Ensembl 116 GRCh38.p14, preservando il GTF standard | Riconciliazione completa degli identificativi FASTA. |
+| 2026-12-29 | 2.4 — Duplicazioni | Salmon --keepDuplicates | Preservazione degli identificativi e tracciabilità delle ambiguità intergeniche. |
+| 2026-12-29 | 2.4 — Indice | Salmon 2.14.0, primary assembly decoys, k=31 | Indice validato con tutti i riferimenti attesi. |
+| 2026-12-29 | Configurazione WSL2 | 10 GiB RAM e 32 GiB swap, mantenuti temporaneamente per il task 2.5 | Fattibilità computazionale sul portatile. |

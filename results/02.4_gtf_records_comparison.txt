@@ -1,0 +1,8 @@
+Processing standard GTF...
+Processing extended GTF...
+=== COMPLETE GTF RECORD COMPARISON ===
+Standard records: 11248794
+Extended records: 11549229
+Standard records missing from extended: 0
+Additional extended records: 300435
+Complete GTF record superset: PASS

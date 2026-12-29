@@ -1,0 +1,30 @@
+{
+  "standard_transcripts": 646577,
+  "extended_transcripts": 670670,
+  "standard_only": 0,
+  "extended_only": 24093,
+  "metadata_conflicts": 0,
+  "transcript_annotation_superset": true,
+  "standard_feature_counts": {
+    "gene": 78941,
+    "transcript": 646577,
+    "exon": 5087789,
+    "CDS": 3210887,
+    "start_codon": 358265,
+    "stop_codon": 353698,
+    "five_prime_utr": 625728,
+    "three_prime_utr": 886754,
+    "Selenocysteine": 155
+  },
+  "extended_feature_counts": {
+    "gene": 86411,
+    "transcript": 670670,
+    "exon": 5227964,
+    "CDS": 3291199,
+    "start_codon": 368318,
+    "stop_codon": 362497,
+    "five_prime_utr": 640510,
+    "three_prime_utr": 901504,
+    "Selenocysteine": 156
+  }
+}

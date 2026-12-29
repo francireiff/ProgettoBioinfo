@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "indexed_references": 669741,
+  "transcripts": 669547,
+  "decoys": 194,
+  "short_transcripts": 65,
+  "missing_identifiers": 0,
+  "unexpected_identifiers": 0,
+  "duplicate_pairs": 15775,
+  "duplicate_pairs_same_original_sequence": 15775,
+  "duplicate_pairs_different_original_sequence": 0,
+  "cross_gene_duplicate_pairs": 15338,
+  "reference_table_remaining_bytes": 5357928
+}
