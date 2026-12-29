@@ -11,8 +11,9 @@
 - Checkpoint 1: approvato; dipendenze future non bloccanti
 - Fase 2: in corso
 - Task 2.1: completato e approvato dal PM-A
-- Prossimo task: 2.2 - Quality Control
-- Stato: avvio del task 2.2 autorizzato dal PM-A
+- Task 2.2: completato e approvato dal PM-A
+- Prossimo task: 2.3 - Trimming
+- Stato: preparazione del trimming autorizzata; esecuzione subordinata all'approvazione della configurazione
 
 ## Dipendenze aperte
 

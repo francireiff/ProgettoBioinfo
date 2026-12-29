@@ -25,3 +25,7 @@
 | 2026-12-29 | 2.1 | SRA Normalized, prefetch, vdb-validate e fasterq-dump split-3 | Conservazione delle qualità originali e verifica di integrità e completezza. |
 | 2026-12-29 | 2.1 | Compressione gzip lossless: livello 6 per la pilota, livello 1 e mate concorrenti per le altre run | Riduzione dei tempi senza alterazione dei dati decompressi. |
 | 2026-12-29 | 2.1 | Validazione integrale dei FASTQ e audit finale mediante SHA-256 e manifest | Verifica dei conteggi, dei mate, dell'identità dei file e dell'associazione biologica. |
+
+| 2026-12-29 | 2.2 | FastQC 0.13.0 e MultiQC 1.35 con riconciliazione dei conteggi | Verifica di tutti i 16 FASTQ e delle quattro coppie biologiche. |
+| 2026-12-29 | 2.2.4 | Adapter trimming mirato e paired-end approvato in linea di principio | Adattatori rilevati nel 22,78–31,44% al punto cumulativo terminale. Parametri da approvare nel task 2.3. |
+| 2026-12-29 | 2.2.4 | Nessuna esclusione di campioni o deduplicazione generalizzata | Evidenze insufficienti per giustificare tali interventi. |
