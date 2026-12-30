@@ -14,8 +14,9 @@
 - Task 2.2: completato e approvato dal PM-A
 - Task 2.3: completato e approvato dal PM-A
 - Task 2.4: completato e approvato dal PM-A
-- Prossimo task: 2.5 - Quantificazione trascrittomica
-- Stato: avvio del task 2.5 autorizzato dal PM-A
+- Task 2.5: completato e approvato dal PM-A
+- Prossimo task: 2.6 - Aggregazione a livello genico
+- Stato: avvio del task 2.6 autorizzato dal PM-A
 
 ## Dipendenze aperte
 

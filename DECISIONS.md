@@ -39,3 +39,6 @@
 | 2026-12-29 | 2.4 — Duplicazioni | Salmon --keepDuplicates | Preservazione degli identificativi e tracciabilità delle ambiguità intergeniche. |
 | 2026-12-29 | 2.4 — Indice | Salmon 2.14.0, primary assembly decoys, k=31 | Indice validato con tutti i riferimenti attesi. |
 | 2026-12-29 | Configurazione WSL2 | 10 GiB RAM e 32 GiB swap, mantenuti temporaneamente per il task 2.5 | Fattibilità computazionale sul portatile. |
+| 2026-12-30 | 2.5 | Salmon 2.14.0, selective alignment, -l A, --seqBias, --gcBias e quattro thread | Configurazione uniforme e approvata per tutte le librerie. |
+| 2026-12-30 | 2.5 | Mantenimento di tutti gli otto campioni, con formato ISR | Validazione positiva e conservazione delle quattro coppie biologiche. |
+| 2026-12-30 | 2.5 | Mantenimento di SRR32897417 nonostante il mapping inferiore | Assenza di evidenze sufficienti per giustificare esclusioni o ulteriori interventi correttivi. |
