@@ -46,3 +46,4 @@
 | 2026-12-30 | 2.6.2 | tximport 1.38.2, countsFromAbundance="no" e DESeqDataSetFromTximport | Conservazione dei conteggi stimati e delle lunghezze effettive, senza correzioni manuali. |
 | 2026-12-30 | 2.6.3 | Dataset unfitted di 85.308 geni e otto campioni; disegno ~ subject + condition | Quattro coppie preservate, rango 5/5 e tre gradi di libertà residui. |
 | 2026-12-30 | Checkpoint 2 | Approvazione scientifica della fase 2 da parte del PM-A | Otto quantificazioni validate, mapping completo e dataset genico pronto per la fase 3. |
+| 2026-12-30 | G1 | Univocità bidirezionale Ensembl–Entrez sull'intero universo genico di riferimento e congelamento GO BP prima della DEA | Approvazione PM-A; riduzione delle ambiguità di annotazione, con perdita di copertura esplicitamente documentata. |

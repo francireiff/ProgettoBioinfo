@@ -17,8 +17,9 @@
 - Task 2.5: completato e approvato dal PM-A
 - Task 2.6: completato e approvato dal PM-A
 - Checkpoint 2: approvato scientificamente dal PM-A
-- Prossimo task: 3.1 - Validazione del protocollo DEA, con congelamento preliminare G1
-- Stato: in attesa di autorizzazione all'avvio della fase 3
+- G1: completato e approvato dal PM-A
+- Prossimo task: 3.1 - Validazione del protocollo DEA
+- Stato: task 3.1 autorizzato dal PM-A
 
 ## Dipendenze aperte
 

@@ -1,0 +1,15 @@
+metric	value
+reference_genes	85308
+genes_present_in_orgdb	42299
+candidate_mapping_pairs	47754
+forward_unique_genes	41412
+forward_ambiguous_genes	887
+shared_entrez_ids	2546
+genes_with_shared_entrez	6042
+forward_ambiguous_and_reverse_shared	546
+forward_unique_and_reverse_shared	5496
+bidirectional_unique_genes	35916
+annotated_bp_genes	17102
+bp_terms	14863
+gene_term_pairs	1184692
+reference_coverage_pct	20.0473578093497
