@@ -1,0 +1,19 @@
+function (lengthMat, aveLengthSampGene) 
+{
+    nanRows <- which(apply(lengthMat, 1, function(row) any(is.nan(row))))
+    if (length(nanRows) > 0) {
+        for (i in nanRows) {
+            if (all(is.nan(lengthMat[i, ]))) {
+                lengthMat[i, ] <- aveLengthSampGene[i]
+            }
+            else {
+                idx <- is.nan(lengthMat[i, ])
+                lengthMat[i, idx] <- exp(mean(log(lengthMat[i, 
+                  !idx]), na.rm = TRUE))
+            }
+        }
+    }
+    lengthMat
+}
+<bytecode: 0x5c4ed2785ba8>
+<environment: namespace:tximport>

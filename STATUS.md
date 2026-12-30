@@ -2,21 +2,23 @@
 
 - Roadmap: v1.3
 - Fase 0: completata
-- Avanzamento operativo: 1/8 fasi completate
+- Avanzamento operativo: 2/8 fasi completate
 - Fase 1: completata e approvata
 - Task 1.1: completato e approvato
 - Task 1.2: completato e approvato
 - Task 1.3: completato e approvato
 - Task 1.4: completato e approvato
 - Checkpoint 1: approvato; dipendenze future non bloccanti
-- Fase 2: in corso
+- Fase 2: completata e approvata
 - Task 2.1: completato e approvato dal PM-A
 - Task 2.2: completato e approvato dal PM-A
 - Task 2.3: completato e approvato dal PM-A
 - Task 2.4: completato e approvato dal PM-A
 - Task 2.5: completato e approvato dal PM-A
-- Prossimo task: 2.6 - Aggregazione a livello genico
-- Stato: avvio del task 2.6 autorizzato dal PM-A
+- Task 2.6: completato e approvato dal PM-A
+- Checkpoint 2: approvato scientificamente dal PM-A
+- Prossimo task: 3.1 - Validazione del protocollo DEA, con congelamento preliminare G1
+- Stato: in attesa di autorizzazione all'avvio della fase 3
 
 ## Dipendenze aperte
 

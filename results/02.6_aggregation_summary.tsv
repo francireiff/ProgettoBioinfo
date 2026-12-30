@@ -1,0 +1,17 @@
+metric	value
+samples	8
+biological_pairs	4
+transcripts	669547
+genes	85308
+all_zero_count_genes	44624
+all_zero_tpm_genes	44624
+partial_zero_tpm_genes	19408
+zero_tpm_gene_sample_cells	448328
+sub_k_transcripts	65
+genes_with_sub_k_transcripts	65
+sub_k_only_genes	60
+invalid_effective_lengths	0
+maximum_length_reconciliation_error	5.45696821063757e-12
+design_rank	5
+residual_degrees_of_freedom	3
+status	PASS

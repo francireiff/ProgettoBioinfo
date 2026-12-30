@@ -42,3 +42,7 @@
 | 2026-12-30 | 2.5 | Salmon 2.14.0, selective alignment, -l A, --seqBias, --gcBias e quattro thread | Configurazione uniforme e approvata per tutte le librerie. |
 | 2026-12-30 | 2.5 | Mantenimento di tutti gli otto campioni, con formato ISR | Validazione positiva e conservazione delle quattro coppie biologiche. |
 | 2026-12-30 | 2.5 | Mantenimento di SRR32897417 nonostante il mapping inferiore | Assenza di evidenze sufficienti per giustificare esclusioni o ulteriori interventi correttivi. |
+| 2026-12-30 | 2.6.1 | Mapping tx2gene mediante GTF esteso Ensembl 116, con identificativi trascrittomici versionati e geni stabili | Copertura completa dei 669.547 trascritti quantificati. |
+| 2026-12-30 | 2.6.2 | tximport 1.38.2, countsFromAbundance="no" e DESeqDataSetFromTximport | Conservazione dei conteggi stimati e delle lunghezze effettive, senza correzioni manuali. |
+| 2026-12-30 | 2.6.3 | Dataset unfitted di 85.308 geni e otto campioni; disegno ~ subject + condition | Quattro coppie preservate, rango 5/5 e tre gradi di libertà residui. |
+| 2026-12-30 | Checkpoint 2 | Approvazione scientifica della fase 2 da parte del PM-A | Otto quantificazioni validate, mapping completo e dataset genico pronto per la fase 3. |

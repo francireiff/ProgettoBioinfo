@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "assembly": "GRCh38.p14",
+  "ensembl_release": 116,
+  "gtf_sha256": "ef38b04cde03949d3b6a965575f1cad7861098ef029e7e8ed35c84debcaf13b8",
+  "reference_inventory_sha256": "61079f1a26d00e45dfb40e2ca1ef19805e9ec075a37493a4c0c6561e16a5f39b",
+  "quantification_inventory_sha256": "fc93335d8429a3274d16bcfaa91888c8cc9fe69e194a379fde80ee02370b0bc5",
+  "identical_groups_sha256": "2bed3d7007bb5b142ae32e262f5a74cc3c2834e5746c3395f3878cf1a2923935",
+  "gtf_transcripts": 670670,
+  "gtf_only_transcripts": 1123,
+  "mapped_transcripts": 669547,
+  "stable_genes": 85308,
+  "mapping_coverage_pct": 100.0,
+  "gene_version_collisions": 0,
+  "sub_k_transcripts": 65,
+  "identical_sequence_groups": 10917,
+  "transcripts_in_identical_groups": 26693,
+  "cross_gene_identical_groups": 10561,
+  "validated_samples": 8
+}
