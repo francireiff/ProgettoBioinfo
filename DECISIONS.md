@@ -47,3 +47,8 @@
 | 2026-12-30 | 2.6.3 | Dataset unfitted di 85.308 geni e otto campioni; disegno ~ subject + condition | Quattro coppie preservate, rango 5/5 e tre gradi di libertà residui. |
 | 2026-12-30 | Checkpoint 2 | Approvazione scientifica della fase 2 da parte del PM-A | Otto quantificazioni validate, mapping completo e dataset genico pronto per la fase 3. |
 | 2026-12-30 | G1 | Univocità bidirezionale Ensembl–Entrez sull'intero universo genico di riferimento e congelamento GO BP prima della DEA | Approvazione PM-A; riduzione delle ambiguità di annotazione, con perdita di copertura esplicitamente documentata. |
+| 2027-01-01 | 3.1.1–3.1.2 | Validazione degli input e conferma del disegno appaiato | Quattro coppie, rango 5/5, tre gradi di libertà residui. |
+| 2027-01-01 | 3.1.3 | Prefiltro sui conteggi stimati: almeno 10 in almeno quattro campioni | Mantenuti 18.924 geni su 85.308, pari al 22,18%. |
+| 2027-01-01 | 3.1.4 | Conferma del protocollo Wald, BH, alpha 0,05 e gestione degli NA | Test sintetici superati; nessuna inferenza sui dati reali. |
+| 2027-01-01 | 3.1 | Approvazione formale PM-A | Tutti i controlli superati, inclusi sei checksum. |
+| 2027-01-01 | 3.2 | VST blind=FALSE e PCA sui 500 geni a maggiore varianza | Autorizzazione PM-A limitata all'analisi esplorativa, senza DESeq per inferenza differenziale. |
