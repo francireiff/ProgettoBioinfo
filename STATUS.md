@@ -20,8 +20,9 @@
 - G1: completato e approvato dal PM-A
 - Fase 3: in corso
 - Task 3.1: completato e approvato dal PM-A
-- Prossimo task: 3.2 - Principal Component Analysis
-- Stato: task 3.2 autorizzato dal PM-A, non ancora avviato
+- Task 3.2: completato e approvato dal PM-A
+- Prossimo task: 3.3 - Differential Expression Analysis
+- Stato: task 3.3 autorizzato dal PM-A, non ancora avviato
 
 ## Dipendenze aperte
 

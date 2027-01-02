@@ -1,0 +1,25 @@
+=== INPUT VALIDATION ===
+[1] 18924     8
+~subject + condition
+
+=== EXPLORATORY NORMALIZATION ===
+using 'avgTxLength' from assays(dds), correcting for library size
+PASS: effective-length-aware normalization
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+ 0.05825  0.87112  1.02206  1.02509  1.11735 22.24086 
+
+=== VST METHOD SELECTION ===
+Genes eligible for VST trend subset: 18924 
+Transformation method: vst 
+
+=== TRANSFORMED DATA VALIDATION ===
+[1] 18924     8
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  8.456   8.935   9.558   9.830  10.429  18.756 
+
+=== FINAL VALIDATION ===
+PASS: VST transformation completed
+PASS: all genes and samples preserved
+PASS: transformed values are finite
+PASS: original dataset remains unfitted
+No differential expression testing performed

@@ -1,0 +1,38 @@
+=== PCA INPUT ===
+
+=== GENE SELECTION ===
+Selected genes: 500 
+
+=== PCA COMPUTATION ===
+using ntop=500 top features by variance
+PC1 variance explained: 38.59974 %
+PC2 variance explained: 27.79251 %
+Combined variance explained: 66.39225 %
+                  PC1        PC2   group       name geo_sample     sra_run
+GSM8877704 -14.533997   4.173272  08:pre GSM8877704 GSM8877704 SRR32897423
+GSM8877705 -16.149302   3.334602 08:post GSM8877705 GSM8877705 SRR32897422
+GSM8877706  11.627751  11.502498  09:pre GSM8877706 GSM8877706 SRR32897421
+GSM8877707   3.434418  14.035589 09:post GSM8877707 GSM8877707 SRR32897420
+GSM8877708  -2.421162 -11.244026  10:pre GSM8877708 GSM8877708 SRR32897419
+GSM8877709  -4.426995 -10.296694 10:post GSM8877709 GSM8877709 SRR32897418
+GSM8877710  14.576539  -7.397821  11:pre GSM8877710 GSM8877710 SRR32897417
+GSM8877711   7.892748  -4.107422 11:post GSM8877711 GSM8877711 SRR32897416
+           subject condition
+GSM8877704      08       pre
+GSM8877705      08      post
+GSM8877706      09       pre
+GSM8877707      09      post
+GSM8877708      10       pre
+GSM8877709      10      post
+GSM8877710      11       pre
+GSM8877711      11      post
+
+=== PAIRED SUBJECT CONNECTIONS ===
+
+=== PCA VISUALIZATION ===
+
+=== FINAL VALIDATION ===
+PASS: PCA computed using 500 genes
+PASS: four paired subject connections
+PASS: PCA plots and coordinates saved
+No samples excluded

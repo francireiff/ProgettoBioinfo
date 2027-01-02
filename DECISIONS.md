@@ -52,3 +52,7 @@
 | 2027-01-01 | 3.1.4 | Conferma del protocollo Wald, BH, alpha 0,05 e gestione degli NA | Test sintetici superati; nessuna inferenza sui dati reali. |
 | 2027-01-01 | 3.1 | Approvazione formale PM-A | Tutti i controlli superati, inclusi sei checksum. |
 | 2027-01-01 | 3.2 | VST blind=FALSE e PCA sui 500 geni a maggiore varianza | Autorizzazione PM-A limitata all'analisi esplorativa, senza DESeq per inferenza differenziale. |
+| 2027-01-02 | 3.2.1 | VST blind=FALSE su copia del dataset filtrato | Normalizzazione con lunghezze effettive; 18.924 geni e 8 campioni preservati. |
+| 2027-01-02 | 3.2.2–3.2.3 | PCA sui 500 geni a maggiore varianza | PC1 38,60%, PC2 27,79%; nessuna esclusione di campioni. |
+| 2027-01-02 | 3.2 | Approvazione formale PM-A | Verifiche superate, 13/13 checksum validi. |
+| 2027-01-02 | 3.3 | Autorizzazione PM-A al fitting DESeq2 e al test Wald | Conferma del protocollo approvato al checkpoint 1, con shrinkage apeglm separato dalle stime originali. |
