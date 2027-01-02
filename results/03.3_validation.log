@@ -1,0 +1,28 @@
+=== DATASET RECONCILIATION ===
+
+independent_filtered      non_significant   prefilter_all_zero 
+                1468                16963                44624 
+ prefilter_low_count     significant_down       significant_up 
+               21760                  357                  136 
+
+=== MODEL DIAGNOSTICS ===
+Genes with dispersion >= 10: 13 
+
+=== WALD AND BH VALIDATION ===
+PASS: Wald statistics and p-values verified
+PASS: BH adjustment verified
+
+=== EXPORTED TABLE VALIDATION ===
+PASS: exported tables consistent with R objects
+
+=== FINAL DEG VALIDATION ===
+Total DEG: 493 
+Upregulated: 136 
+Downregulated: 357 
+Numerical zero p-values: 0 
+Numerical zero padj: 0 
+
+=== FINAL VALIDATION ===
+PASS: complete gene universe reconciled
+PASS: statistical results verified
+PASS: original DEG classification preserved

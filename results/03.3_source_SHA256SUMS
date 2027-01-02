@@ -1,0 +1,11 @@
+1a342a02fd2385e44b7333ff6a87560a27269d8527de544c883556eec99ad24e  /home/francesco/bioinfo_data/derived/dea/task_3.3/dds_fitted.rds
+d7c8c793a861d3eb04e094de1638f77a3df79c66b66131788a8bc6877e134cc6  /home/francesco/bioinfo_data/derived/dea/task_3.3/sessionInfo.txt
+9e71528811e9dfe67285bf7c0ee451cd3b80b509df8dffacb5d80ef6a7107ae6  /home/francesco/bioinfo_data/derived/dea/task_3.3/wald_results.rds
+f526bef4447eb3d99921a71d3a550f9ad4f4eb4cafa4a534aae0438af1db3a70  /home/francesco/bioinfo_data/derived/dea/task_3.3/wald_results_complete.tsv
+9db00225a200b545a184a69e29ec99e1b424bf4b7f0915224a959ac62cb04000  /home/francesco/bioinfo_data/derived/dea/task_3.3/apeglm_results.rds
+df0e0f0089d9f4915587bd6a21b22586cd1294bc3c909a0f22e23f72153c2b42  /home/francesco/bioinfo_data/derived/dea/task_3.3/lfc_comparison.tsv
+9ea5635b15bdaca2179eb3ef61f66ce1ad2094dcd868e09bc2c2a7b63f09c615  /home/francesco/bioinfo_data/logs/task_3.3/fitting.log
+1a18ad25848af30c50d040fbba9a5d3f45e51918b496cfc0ab61f2584f837ddd  /home/francesco/bioinfo_data/logs/task_3.3/wald_results.log
+ac3cfc193c6909c278f6bdfc4cf7cdfffa062cef85d9dde33f2091a7a0572226  /home/francesco/bioinfo_data/logs/task_3.3/shrinkage.log
+3ff18c729597627310fc8e6ccec0297dc5ba9fd8a367883f8e8fb74b7c3e351b  /home/francesco/bioinfo_data/logs/task_3.3/validation.log
+1a005fab92b3c86e51ec0cd85f59ccdcc80777eda546f253294036f5dc901807  /home/francesco/bioinfo_data/logs/task_3.3/validation_failed_attributes.log

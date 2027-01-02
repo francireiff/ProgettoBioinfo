@@ -1,0 +1,41 @@
+=== INPUT VALIDATION ===
+
+=== APEGLM SHRINKAGE ===
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+
+=== STATISTICAL INTEGRITY ===
+PASS: original p-values preserved
+PASS: original adjusted p-values preserved
+
+=== SHRINKAGE DIAGNOSTICS ===
+Finite shrunken LFC: 18924 
+Valid posterior SD: 18924 
+Unavailable shrunken LFC: 0 
+
+=== EFFECT SIZE COMPARISON ===
+Original absolute LFC:
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+0.0000302 0.0756104 0.1745384 0.3114310 0.3676848 8.9352177 
+Shrunken absolute LFC:
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+0.0000012 0.0078305 0.0198319 0.0548026 0.0465827 9.4868585 
+Original absolute LFC among DEG:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.2389  0.4319  0.6767  1.1044  1.4165  8.7488 
+Shrunken absolute LFC among DEG:
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+0.003903 0.313435 0.465045 0.677904 0.838098 9.486859 
+Opposite signs: 47 
+Opposite signs among DEG: 0 
+
+=== SAVE RESULTS ===
+
+=== FINAL VALIDATION ===
+Original DEG count: 493 
+PASS: original and shrunken estimates saved separately
+PASS: original Wald statistics retained
+PASS: original DEG selection preserved
+PASS: shrinkage diagnostics

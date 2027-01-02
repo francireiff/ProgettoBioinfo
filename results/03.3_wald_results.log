@@ -1,0 +1,55 @@
+=== WALD RESULTS ===
+[1] "mean of normalized counts for all samples"    
+[2] "log2 fold change (MLE): condition post vs pre"
+[3] "standard error: condition post vs pre"        
+[4] "Wald statistic: condition post vs pre"        
+[5] "Wald test p-value: condition post vs pre"     
+[6] "BH adjusted p-values"                         
+
+=== CONTRAST VALIDATION ===
+PASS: original post/pre coefficient verified
+
+=== INDEPENDENT FILTERING ===
+Filter threshold: 14.93933 
+Filter quantile: 0.07755102 
+Valid tests: 18924 
+Invalid tests: 0 
+Valid adjusted p-values: 17456 
+
+=== BH VALIDATION ===
+PASS: BH adjustment independently reproduced
+
+=== DEG CLASSIFICATION ===
+Total DEG: 493 
+Upregulated: 136 
+Downregulated: 357 
+Significant with zero log2FC: 0 
+Non-significant: 16963 
+Independent-filtered: 1468 
+Invalid tests: 0 
+
+=== DESEQ2 SUMMARY ===
+
+out of 18924 with nonzero total read count
+adjusted p-value < 0.05
+LFC > 0 (up)       : 136, 0.72%
+LFC < 0 (down)     : 357, 1.9%
+outliers [1]       : 0, 0%
+low counts [2]     : 1468, 7.8%
+(mean count < 15)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results
+
+
+=== COMPLETE GENE AUDIT ===
+
+independent_filtered      non_significant   prefilter_all_zero 
+                1468                16963                44624 
+ prefilter_low_count     significant_down       significant_up 
+               21760                  357                  136 
+
+=== FINAL VALIDATION ===
+PASS: BH correction verified
+PASS: DEG counts reconciled
+PASS: complete 85,308-gene audit saved
+No LFC shrinkage performed

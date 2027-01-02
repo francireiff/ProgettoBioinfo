@@ -1,0 +1,48 @@
+=== SOFTWARE VALIDATION ===
+
+=== INPUT VALIDATION ===
+[1] 18924     8
+~subject + condition
+
+=== DESEQ2 MODEL FITTING ===
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+
+=== FIT VALIDATION ===
+
+=== NORMALIZATION FACTORS ===
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+ 0.05825  0.87112  1.02206  1.02509  1.11735 22.24086 
+
+=== DISPERSION ESTIMATION ===
+Requested fit: parametric
+Actual fit: parametric 
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+ 0.003819  0.015059  0.038131  0.158935  0.165133 10.000000 
+Invalid dispersions: 0 
+
+=== MODEL COEFFICIENTS ===
+[1] "Intercept"             "subject_09_vs_08"      "subject_10_vs_08"     
+[4] "subject_11_vs_08"      "condition_post_vs_pre"
+
+=== MODEL CONVERGENCE ===
+beta_conv
+ TRUE  <NA> 
+18924     0 
+Non-converged or unknown: 0 
+
+=== ORIGINAL DATASET VALIDATION ===
+PASS: original dataset remains unfitted
+
+=== FINAL VALIDATION ===
+PASS: fitted dataset saved
+PASS: paired design preserved
+PASS: post/pre coefficient verified
+PASS: counts and effective lengths preserved
+PASS: model diagnostics
+No results extraction or LFC shrinkage performed

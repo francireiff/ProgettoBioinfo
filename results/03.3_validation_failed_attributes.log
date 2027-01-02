@@ -1,0 +1,17 @@
+=== DATASET RECONCILIATION ===
+
+independent_filtered      non_significant   prefilter_all_zero 
+                1468                16963                44624 
+ prefilter_low_count     significant_down       significant_up 
+               21760                  357                  136 
+
+=== MODEL DIAGNOSTICS ===
+Genes with dispersion >= 10: 13 
+
+=== WALD AND BH VALIDATION ===
+PASS: Wald statistics and p-values verified
+PASS: BH adjustment verified
+
+=== EXPORTED TABLE VALIDATION ===
+Error: same_values(comparison$log2FC_apeglm, shrunk$log2FoldChange) is not TRUE
+Execution halted

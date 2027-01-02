@@ -56,3 +56,9 @@
 | 2027-01-02 | 3.2.2–3.2.3 | PCA sui 500 geni a maggiore varianza | PC1 38,60%, PC2 27,79%; nessuna esclusione di campioni. |
 | 2027-01-02 | 3.2 | Approvazione formale PM-A | Verifiche superate, 13/13 checksum validi. |
 | 2027-01-02 | 3.3 | Autorizzazione PM-A al fitting DESeq2 e al test Wald | Conferma del protocollo approvato al checkpoint 1, con shrinkage apeglm separato dalle stime originali. |
+| 2027-01-02 | 3.3.1 | Fitting DESeq2 con modello appaiato e dispersioni parametriche | 18.924 modelli convergenti, nessun fallback. |
+| 2027-01-02 | 3.3.2 | Wald post/pre, BH e independent filtering | 493 DEG: 136 upregulated e 357 downregulated. |
+| 2027-01-02 | 3.3.3 | Shrinkage apeglm separato dalle stime originali | 18.924 stime valide; significatività primaria invariata. |
+| 2027-01-02 | 3.3.4 | Validazione statistica e riconciliazione degli output | 85.308 geni riconciliati; 24/24 checksum verificati. |
+| 2027-01-02 | 3.3 | Approvazione formale PM-A | Protocollo rispettato senza modifiche retrospettive. |
+| 2027-01-02 | 3.4 | Autorizzazione PM-A alla sintesi e visualizzazione DEA | Volcano con LFC originali, top 20 per padj, p-value e ENSG. |
