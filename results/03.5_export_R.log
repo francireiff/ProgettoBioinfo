@@ -1,0 +1,37 @@
+=== INPUT VALIDATION ===
+=== R ELIGIBILITY ===
+Input genes: 18924 
+Invalid IDs: 0 
+Invalid tests: 0 
+Eligible genes: 18924 
+
+=== DIRECTIONAL RANKING ===
+
+=== VALIDATION ===
+Ranked genes: 18924 
+Missing padj retained: 1468 
+Positive Wald: 9339 
+Negative Wald: 9585 
+Zero Wald: 0 
+Repeated Wald scores: 301 
+Maximum Wald: 9.233766 
+Minimum Wald: -8.086585 
+
+=== TOP FIVE ===
+ rank         gene_id     stat       pvalue         padj log2FoldChange
+    1 ENSG00000222328 9.233766 2.612814e-20 4.560929e-16      1.5619578
+    2 ENSG00000212232 6.975094 3.056672e-12 6.819328e-09      1.1683159
+    3 ENSG00000178573 5.834482 5.395781e-09 4.709438e-06      0.6061616
+    4 ENSG00000100453 5.605137 2.080898e-08 1.345339e-05      0.6054131
+    5 ENSG00000135362 5.462697 4.689537e-08 2.822778e-05      0.6886876
+
+=== BOTTOM FIVE ===
+  rank         gene_id      stat       pvalue         padj log2FoldChange
+ 18920 ENSG00000236383 -7.556777 4.131789e-14 1.202075e-10      -5.512032
+ 18921 ENSG00000125144 -7.588734 3.230474e-14 1.127823e-10      -4.189766
+ 18922 ENSG00000133477 -7.970186 1.584362e-15 6.914157e-12      -4.676442
+ 18923 ENSG00000115266 -8.029856 9.758742e-16 5.678287e-12      -3.697440
+ 18924 ENSG00000258947 -8.086585 6.136107e-16 5.355594e-12      -4.015953
+
+=== EXPORT ===
+PASS: directional ranking exported successfully

@@ -1,0 +1,28 @@
+=== SOURCE VALIDATION ===
+
+=== INDEPENDENT D VALIDATION ===
+PASS: D identities, ordering and statistics
+
+=== INDEPENDENT R VALIDATION ===
+PASS: R identities, ranking and statistics
+
+=== CROSS-DATASET RECONCILIATION ===
+PASS: D is a subset of R
+PASS: all independent-filtered genes retained
+PASS: top 20 reconciled with task 3.4
+
+=== TIE AUDIT ===
+Distinct original Wald scores: 18623 
+Tie groups: 200 
+Genes involved in ties: 501 
+Repeated scores beyond first occurrence: 301 
+Repeated scores after TSV export: 301 
+Largest tie group: 11 
+
+=== FINAL SUMMARY ===
+D: 493 
+R: 18924 
+R outside D: 18431 
+Missing padj retained: 1468 
+
+PASS: independent D and R validation completed

@@ -1,0 +1,9 @@
+=== INPUT VALIDATION ===
+=== D SELECTION ===
+=== D VALIDATION ===
+D genes: 493 
+
+Downregulated   Upregulated 
+          357           136 
+=== EXPORT ===
+PASS: D exported successfully

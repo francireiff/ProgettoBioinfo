@@ -68,3 +68,7 @@
 | 2027-01-02 | 3.4.4-3.4.5 | Revisione PCA e interpretazione descrittiva | Nessuna esclusione o modifica del protocollo. |
 | 2027-01-02 | 3.4 | Approvazione formale PM-A | Otto artefatti verificati mediante il primo manifest SHA-256. |
 | 2027-01-02 | 3.5 | Autorizzazione PM-A all'esportazione di D e R | D per padj crescente; R per Wald decrescente, includendo i test validi con padj mancante. |
+
+| 2027-01-02 | 3.5 | Esportazione definitiva di D e R secondo il protocollo approvato | 493 DEG e 18.924 geni nel ranking, inclusi 1.468 test validi con padj mancante. |
+| 2027-01-02 | 3.5 | Approvazione formale PM-A | Validazione indipendente e otto checksum verificati. |
+| 2027-01-02 | Checkpoint 3 | Approvazione scientifica della fase 3 | DEA completata, D e R validati e disponibili per le fasi successive. |
