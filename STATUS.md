@@ -22,8 +22,9 @@
 - Task 3.1: completato e approvato dal PM-A
 - Task 3.2: completato e approvato dal PM-A
 - Task 3.3: completato e approvato dal PM-A
-- Prossimo task: 3.4 - Visualizzazione e sintesi DEA
-- Stato: task 3.4 autorizzato dal PM-A, non ancora avviato
+- Task 3.4: completato e approvato dal PM-A
+- Prossimo task: 3.5 - Esportazione e validazione di D e R
+- Stato: task 3.5 autorizzato dal PM-A, non ancora avviato
 
 ## Dipendenze aperte
 

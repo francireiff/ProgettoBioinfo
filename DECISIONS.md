@@ -62,3 +62,9 @@
 | 2027-01-02 | 3.3.4 | Validazione statistica e riconciliazione degli output | 85.308 geni riconciliati; 24/24 checksum verificati. |
 | 2027-01-02 | 3.3 | Approvazione formale PM-A | Protocollo rispettato senza modifiche retrospettive. |
 | 2027-01-02 | 3.4 | Autorizzazione PM-A alla sintesi e visualizzazione DEA | Volcano con LFC originali, top 20 per padj, p-value e ENSG. |
+| 2027-01-02 | 3.4.1 | Volcano plot con log2FC originali e padj | 17.456 geni rappresentati, inclusi tutti i 493 DEG. |
+| 2027-01-02 | 3.4.2 | Top 20 ordinati per padj, p-value ed ENSG | Ordinamento deterministico; 17 downregulated e 3 upregulated. |
+| 2027-01-02 | 3.4.3 | Riconciliazione delle identita dei DEG | 136 upregulated e 357 downregulated. |
+| 2027-01-02 | 3.4.4-3.4.5 | Revisione PCA e interpretazione descrittiva | Nessuna esclusione o modifica del protocollo. |
+| 2027-01-02 | 3.4 | Approvazione formale PM-A | Otto artefatti verificati mediante il primo manifest SHA-256. |
+| 2027-01-02 | 3.5 | Autorizzazione PM-A all'esportazione di D e R | D per padj crescente; R per Wald decrescente, includendo i test validi con padj mancante. |

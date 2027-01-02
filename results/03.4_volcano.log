@@ -1,0 +1,19 @@
+=== VOLCANO INPUT ===
+Genes available: 18924 
+Genes plotted: 17456 
+Genes omitted from plot: 1468 
+
+=== GENE CLASSIFICATION ===
+
+  Downregulated Non-significant     Upregulated 
+            357           16963             136 
+
+=== DISPLAY TRANSFORMATION ===
+Numerical zeros adjusted for display: 0 
+
+=== VOLCANO PLOT ===
+
+=== FINAL VALIDATION ===
+PASS: original LFC and adjusted p-values used
+PASS: all 493 DEG represented
+PASS: volcano plot and plotting data saved

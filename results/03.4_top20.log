@@ -1,0 +1,30 @@
+=== DEG SELECTION ===
+
+=== DETERMINISTIC SORTING ===
+
+=== TOP 20 DEG ===
+ rank         gene_id log2FoldChange      pvalue        padj     direction
+    1 ENSG00000222328       1.561958 2.61281e-20 4.56093e-16   Upregulated
+    2 ENSG00000258947      -4.015953 6.13611e-16 5.35559e-12 Downregulated
+    3 ENSG00000115266      -3.697440 9.75874e-16 5.67829e-12 Downregulated
+    4 ENSG00000133477      -4.676442 1.58436e-15 6.91416e-12 Downregulated
+    5 ENSG00000125144      -4.189766 3.23047e-14 1.12782e-10 Downregulated
+    6 ENSG00000236383      -5.512032 4.13179e-14 1.20208e-10 Downregulated
+    7 ENSG00000212232       1.168316 3.05667e-12 6.81933e-09   Upregulated
+    8 ENSG00000255185      -8.210244 3.12526e-12 6.81933e-09 Downregulated
+    9 ENSG00000247982      -0.710183 1.69640e-11 2.98303e-08 Downregulated
+   10 ENSG00000269821      -0.905301 1.70889e-11 2.98303e-08 Downregulated
+   11 ENSG00000228877      -2.087368 3.61590e-10 5.73810e-07 Downregulated
+   12 ENSG00000186815      -0.495635 5.63012e-10 8.18995e-07 Downregulated
+   13 ENSG00000141934      -4.403569 6.54427e-10 8.78745e-07 Downregulated
+   14 ENSG00000214688      -2.055251 9.00936e-10 1.12334e-06 Downregulated
+   15 ENSG00000010327      -0.503032 1.10584e-09 1.28690e-06 Downregulated
+   16 ENSG00000054967      -0.755428 1.79804e-09 1.96166e-06 Downregulated
+   17 ENSG00000196092      -0.606449 3.21597e-09 3.30223e-06 Downregulated
+   18 ENSG00000205085      -1.928706 3.62993e-09 3.52022e-06 Downregulated
+   19 ENSG00000068976      -1.733681 4.28955e-09 3.94097e-06 Downregulated
+   20 ENSG00000178573       0.606162 5.39578e-09 4.70944e-06   Upregulated
+
+=== VALIDATION ===
+PASS: top 20 significant genes exported
+PASS: prespecified ordering applied

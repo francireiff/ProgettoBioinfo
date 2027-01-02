@@ -1,0 +1,11 @@
+=== DEG COUNTS ===
+     direction genes percent_of_DEG
+   Upregulated   136       27.58621
+ Downregulated   357       72.41379
+
+=== TOP 20 DIRECTIONS ===
+
+Downregulated   Upregulated 
+           17             3 
+
+PASS: DEG identities and counts reconciled
